@@ -1,0 +1,12 @@
+Jogo no cmd: .\mvnw.cmd clean spring-boot:run
+
+
+Abra o navegador
+
+Acesse: http://localhost:8081
+
+Faça login com:
+
+E-mail: joao@email.com
+
+Senha: 123456
